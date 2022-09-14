@@ -6,11 +6,12 @@ to https://status.notehub.io/ at least 24 hours in advance.
 
 If you use one of the following APIs, you will need to update your code to use the new field names as shown below/
 
-## `https://api.notefile.net/v1/projects/{projectUID}/events`
+### `https://api.notefile.net/v1/projects/{_projectUID_}/events`
 
 | Current Field Name | Updated Field Name | Notes |
 ---------------------------------------------------
 | body | body ||
+
 | capturedwhen (unix time stamped)
 | device_uiddevice ||
 | filefile ||
@@ -29,7 +30,7 @@ If you use one of the following APIs, you will need to update your code to use t
 | tower_location.whentower_when ||
 | uidevent ||
 
-## `https://api.notefile.net/v1/projects/uid/devices/uid/latest`
+## `https://api.notefile.net/v1/projects/_{projectUID}_/devices/_{deviceUID}_/latest`
 Current Field NameUpdated Field Name
 bodybody
 capturedwhen (unix time stamped)
