@@ -4,7 +4,7 @@ returned by the V1 Events APIs to exactly match the event data structure used
 for routed events. This update is targeted for the week of September 19th. The specific time of the update will be posted
 to https://status.notehub.io/ at least 24 hours in advance.
 
-If you use one of the following APIs, you will need to update your code to use the new field names as shown below/
+If you use one of the following APIs, you will need to update your code to use the new field names as shown below.
 
 ### `https://api.notefile.net/v1/projects/{uid}/events`
 
@@ -31,6 +31,7 @@ uid | event ||
 
 ### `https://api.notefile.net/v1/projects/{uid}/devices/{uid}/latest`
 Current Field Name | Updated Field Name | Note
+-------------------|--------------------|-----
 body | body | (unchanged)
 captured | when | unix timestamp
 event_uid | event |
