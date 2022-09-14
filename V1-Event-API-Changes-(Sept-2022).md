@@ -8,9 +8,9 @@ If you use one of the following APIs, you will need to update your code to use t
 
 ### `https://api.notefile.net/v1/projects/{_projectUID_}/events`
 
-| Current Field Name | Updated Field Name | Notes |
----------------------------------------------------
-| body | body ||
+Current Field Name | Updated Field Name | Notes
+-------------------|--------------------|------
+body | body 
 
 | capturedwhen (unix time stamped)
 | device_uiddevice ||
