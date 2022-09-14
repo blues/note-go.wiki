@@ -6,7 +6,7 @@ to https://status.notehub.io/ at least 24 hours in advance.
 
 If you use one of the following APIs, you will need to update your code to use the new field names as shown below/
 
-### `https://api.notefile.net/v1/projects/{_projectUID_}/events`
+### `https://api.notefile.net/v1/projects/{uid}/events`
 
 Current Field Name | Updated Field Name | Notes |
 -------------------|--------------------|-------|
@@ -29,7 +29,7 @@ tower_location.timezone | tower_timezone ||
 tower_location.when | tower_when ||
 uid | event ||
 
-### `https://api.notefile.net/v1/projects/_{projectUID}_/devices/_{deviceUID}_/latest`
+### `https://api.notefile.net/v1/projects/{uid}/devices/{uid}/latest`
 Current Field Name | Updated Field Name | Note
 body | body | (unchanged)
 captured | when | unix timestamp
