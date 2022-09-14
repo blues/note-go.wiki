@@ -10,31 +10,31 @@ If you use one of the following APIs, you will need to update your code to use t
 
 Current Field Name | Updated Field Name | Notes |
 -------------------|--------------------|-------|
-body | body ||
-captured | when (unix time stamped)
+body | body | (unchanged)|
+captured | when | unix timestamp |
 device_uid | device ||
-file | file ||
-gps_location.countrywhere_country ||
-gps_location.latitudewhere_lat ||
-gps_location.longitudewhere_lon ||
-gps_location.namewhere_location ||
-gps_location.timezonewhere_timezone ||
-gps_location.whenwhere_when ||
-receivedreceived (unix time stamped)
-tower_location.countrytower_country
-tower_location.latitudetower_lat
+file | file | (unchanged)|
+gps_location.country | where_country ||
+gps_location.latitude | where_lat ||
+gps_location.longitude | where_lon ||
+gps_location.name | where_location ||
+gps_location.timezone | where_timezone ||
+gps_location.when | where_when ||
+received | received | unix timestamp |
+tower_location.country | tower_country
+tower_location.latitude | tower_lat
 tower_location.longitude | tower_lon ||
-tower_location.nametower_location ||
-tower_location.timezonetower_timezone ||
-tower_location.whentower_when ||
-uidevent ||
+tower_location.name | tower_location ||
+tower_location.timezone | tower_timezone ||
+tower_location.when | tower_when ||
+uid | event ||
 
-## `https://api.notefile.net/v1/projects/_{projectUID}_/devices/_{deviceUID}_/latest`
-Current Field NameUpdated Field Name
-bodybody
-capturedwhen (unix time stamped)
-event_uidevent
-filefile
-receivedreceived (unix time stamped)
+### `https://api.notefile.net/v1/projects/_{projectUID}_/devices/_{deviceUID}_/latest`
+Current Field Name | Updated Field Name | Note
+body | body | (unchanged)
+captured | when | unix timestamp
+event_uid | event |
+file | file |  (unchanged)
+received | received | unix timestamp
 
-The current definition of the event structure can be found here: https://github.com/blues/note-go/blob/main/note/event.go
+The full definition of the event structure can be found here: https://github.com/blues/note-go/blob/main/note/event.go
