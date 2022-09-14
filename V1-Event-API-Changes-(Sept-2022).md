@@ -8,27 +8,26 @@ If you use one of the following APIs, you will need to update your code to use t
 
 ### `https://api.notefile.net/v1/projects/{_projectUID_}/events`
 
-Current Field Name | Updated Field Name | Notes
--------------------|--------------------|------
-body | body 
-
-| capturedwhen (unix time stamped)
-| device_uiddevice ||
-| filefile ||
-| gps_location.countrywhere_country ||
-| gps_location.latitudewhere_lat ||
-| gps_location.longitudewhere_lon ||
-| gps_location.namewhere_location ||
-| gps_location.timezonewhere_timezone ||
-| gps_location.whenwhere_when ||
-| receivedreceived (unix time stamped)
-| tower_location.countrytower_country
-| tower_location.latitudetower_lat
-| tower_location.longitude | tower_lon ||
-| tower_location.nametower_location ||
-| tower_location.timezonetower_timezone ||
-| tower_location.whentower_when ||
-| uidevent ||
+Current Field Name | Updated Field Name | Notes |
+-------------------|--------------------|-------|
+body | body ||
+captured | when (unix time stamped)
+device_uid | device ||
+file | file ||
+gps_location.countrywhere_country ||
+gps_location.latitudewhere_lat ||
+gps_location.longitudewhere_lon ||
+gps_location.namewhere_location ||
+gps_location.timezonewhere_timezone ||
+gps_location.whenwhere_when ||
+receivedreceived (unix time stamped)
+tower_location.countrytower_country
+tower_location.latitudetower_lat
+tower_location.longitude | tower_lon ||
+tower_location.nametower_location ||
+tower_location.timezonetower_timezone ||
+tower_location.whentower_when ||
+uidevent ||
 
 ## `https://api.notefile.net/v1/projects/_{projectUID}_/devices/_{deviceUID}_/latest`
 Current Field NameUpdated Field Name
